@@ -36,3 +36,13 @@ Foi implementado um circuito capaz de controlar o acionamento de um LED de forma
 - Montagem de circuitos em protoboard.
 - Integração entre programação e eletrônica.
 
+
+## Demonstração em vídeo
+
+Confira o circuito em funcionamento no vídeo demonstrativo:
+
+[![Assistir ao vídeo no YouTube](https://img.youtube.com/vi/2ADm8v5U5T0/0.jpg)](https://youtube.com/shorts/2ADm8v5U5T0)
+
+[Assistir ao vídeo no YouTube](https://youtube.com/shorts/2ADm8v5U5T0)
+
+
